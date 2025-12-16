@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photographer Landing Page Footer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      gap: 40px;
+    }
+
+    /* Logo and Contact */
+    .footer-contact {
+      flex: 1 1 250px;
+    }
+
+    .footer-contact img {
+      width: 120px;
+      margin-bottom: 15px;
+    }
+
+    .footer-contact p {
+      margin: 5px 0;
+    }
+
+    .social-icons a {
+      color: #fff;
+      margin-right: 15px;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #f39c12;
+    }
+
+    /* Navigation */
+    .footer-nav {
+      flex: 1 1 200px;
+    }
+
+    .footer-nav h3 {
+      margin-bottom: 15px;
+    }
+
+    .footer-nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-nav ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-nav ul li a:hover {
+      color: #f39c12;
+    }
+
+    /* Open/Close Time */
+    .footer-hours {
+      flex: 1 1 200px;
+    }
+
+    .footer-hours h3 {
+      margin-bottom: 15px;
+    }
+
+    .footer-hours p {
+      margin: 5px 0;
+    }
+
+    /* Map */
+    .footer-map {
+      flex: 1 1 100%;
+      margin-top: 30px;
+    }
+
+    .footer-map iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+      }
+      .footer-map {
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<footer>
+  <div class="footer-container">
+
+    <!-- Logo & Contact -->
+    <div class="footer-contact">
+      <img src="images/logo.png" alt="Photographer Logo">
+      <p>Email: <a href="mailto:photographer@example.com" style="color:#f39c12;">photographer@example.com</a></p>
+      <p>Phone: <a href="tel:+1234567890" style="color:#f39c12;">+1 234 567 890</a></p>
+      <div class="social-icons">
+        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-pinterest"></i></a>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="footer-nav">
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Open/Close Time -->
+    <div class="footer-hours">
+      <h3>Working Hours</h3>
+      <p>Mon - Fri: 09:00 AM - 06:00 PM</p>
+      <p>Sat: 10:00 AM - 04:00 PM</p>
+      <p>Sun: Closed</p>
+    </div>
+
+    <!-- Map -->
+    <div class="footer-map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0869350166896!2d-122.41941518468143!3d37.77492927975956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c8b0e8c1f%3A0x4e8e1a0b1a1bbcd3!2sSan+Francisco!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
